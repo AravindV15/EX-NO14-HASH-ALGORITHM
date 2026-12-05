@@ -62,7 +62,7 @@ int main() {
 ```
 ## Output:
 
-<img width="908" height="382" alt="Screenshot 2026-12-04 134445" src="https://github.com/user-attachments/assets/7889ae1a-2ae0-46ca-b156-80eafadd2a20" />
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/d709ff31-9449-4127-86d1-230324a2f2c4" />
 
 ## Result:
 The program is executed successfully.
